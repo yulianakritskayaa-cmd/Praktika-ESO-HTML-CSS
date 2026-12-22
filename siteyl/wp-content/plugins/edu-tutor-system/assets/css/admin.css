@@ -1,0 +1,259 @@
+/**
+ * Стили административной панели тренажёра.
+ */
+
+.edu-admin {
+	--ea-blue: #0284c7;
+	--ea-blue-dark: #0369a1;
+	--ea-blue-soft: #e0f2fe;
+	--ea-blue-pale: #f0f7ff;
+	--ea-border: #bae6fd;
+	--ea-text: #0f172a;
+	--ea-muted: #475569;
+	--ea-success: #15803d;
+	--ea-danger: #b91c1c;
+}
+
+.edu-admin .page-title-action {
+	margin-left: 10px;
+}
+
+.edu-admin__seed {
+	margin-left: 8px;
+}
+
+.edu-admin__intro {
+	max-width: 900px;
+	color: var(--ea-muted);
+}
+
+.edu-admin__filters {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px;
+	margin: 16px 0;
+	padding: 14px;
+	background: var(--ea-blue-pale);
+	border: 1px solid var(--ea-border);
+	border-radius: 8px;
+}
+
+.edu-admin__filters select,
+.edu-admin__filters input[type="search"] {
+	min-height: 32px;
+	margin: 0;
+}
+
+.edu-admin__filters input[type="search"] {
+	min-width: 230px;
+}
+
+.edu-admin__table {
+	margin-top: 8px;
+}
+
+.edu-admin__table th {
+	font-weight: 700;
+}
+
+.edu-admin__col-id {
+	width: 64px;
+}
+
+.edu-admin__col-actions {
+	width: 150px;
+}
+
+.edu-admin__question {
+	max-width: 420px;
+}
+
+.edu-admin__actions a {
+	text-decoration: none;
+}
+
+.edu-admin__delete {
+	color: var(--ea-danger);
+}
+
+.edu-admin__stats {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: 14px;
+	max-width: 760px;
+	margin: 18px 0;
+}
+
+.edu-admin__stat {
+	padding: 16px 18px;
+	background: #ffffff;
+	border: 1px solid var(--ea-border);
+	border-left: 4px solid var(--ea-blue);
+	border-radius: 8px;
+	box-shadow: 0 2px 6px rgba(2, 132, 199, 0.05);
+}
+
+.edu-admin__stat-value {
+	display: block;
+	color: var(--ea-text);
+	font-family: Georgia, "Times New Roman", serif;
+	font-size: 28px;
+	font-weight: 700;
+	line-height: 1.1;
+}
+
+.edu-admin__stat-label {
+	display: block;
+	margin-top: 4px;
+	color: var(--ea-muted);
+	font-size: 12px;
+	font-weight: 600;
+	letter-spacing: 0.03em;
+	text-transform: uppercase;
+}
+
+.edu-badge {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-width: 46px;
+	padding: 3px 8px;
+	border: 1px solid var(--ea-border);
+	border-radius: 6px;
+	background: var(--ea-blue-soft);
+	color: #075985;
+	font-size: 11px;
+	font-weight: 800;
+	letter-spacing: 0.04em;
+}
+
+.edu-badge--css {
+	background: var(--ea-blue);
+	border-color: var(--ea-blue);
+	color: #ffffff;
+}
+
+.edu-result {
+	display: inline-flex;
+	min-width: 48px;
+	justify-content: center;
+	padding: 3px 8px;
+	border-radius: 999px;
+	font-size: 11px;
+	font-weight: 800;
+}
+
+.edu-result--good {
+	background: #dcfce7;
+	color: var(--ea-success);
+}
+
+.edu-result--middle {
+	background: #fef3c7;
+	color: #92400e;
+}
+
+.edu-result--low {
+	background: #fee2e2;
+	color: var(--ea-danger);
+}
+
+.edu-admin__form {
+	max-width: 900px;
+}
+
+.edu-admin__form .form-table th {
+	width: 210px;
+}
+
+.edu-admin__options {
+	display: grid;
+	gap: 8px;
+	max-width: 620px;
+}
+
+.edu-admin__option-row {
+	display: flex;
+	align-items: center;
+	gap: 9px;
+}
+
+.edu-admin__option-letter {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 28px;
+	height: 28px;
+	flex: 0 0 28px;
+	background: var(--ea-blue-pale);
+	border: 1px solid var(--ea-border);
+	border-radius: 6px;
+	color: var(--ea-blue-dark);
+	font-size: 12px;
+	font-weight: 800;
+}
+
+.edu-admin__option-row input {
+	flex: 1;
+}
+
+.edu-admin .tablenav {
+	margin-top: 14px;
+}
+
+.edu-admin .tablenav-pages {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 5px;
+}
+
+.edu-admin .tablenav-pages .page-numbers {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-width: 32px;
+	min-height: 30px;
+	padding: 3px 7px;
+	border: 1px solid var(--ea-border);
+	border-radius: 5px;
+	background: #ffffff;
+	color: var(--ea-text);
+	font-size: 12px;
+	font-weight: 700;
+	text-decoration: none;
+}
+
+.edu-admin .tablenav-pages .page-numbers.current,
+.edu-admin .tablenav-pages .page-numbers:hover {
+	background: var(--ea-blue);
+	border-color: var(--ea-blue);
+	color: #ffffff;
+}
+
+.edu-admin .displaying-num {
+	margin-right: 8px;
+	color: var(--ea-muted);
+	font-size: 12px;
+}
+
+@media (max-width: 782px) {
+	.edu-admin__stats {
+		grid-template-columns: minmax(0, 1fr);
+	}
+
+	.edu-admin__filters {
+		align-items: stretch;
+	}
+
+	.edu-admin__filters select,
+	.edu-admin__filters input[type="search"],
+	.edu-admin__filters .button {
+		width: 100%;
+	}
+
+	.edu-admin__form .form-table th {
+		width: auto;
+	}
+}

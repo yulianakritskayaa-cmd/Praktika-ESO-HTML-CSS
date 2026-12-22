@@ -1,0 +1,8 @@
+﻿.osp/
+wp-config.php
+wp-content/cache/
+wp-content/upgrade/
+wp-content/uploads/
+*.log
+.DS_Store
+Thumbs.db
